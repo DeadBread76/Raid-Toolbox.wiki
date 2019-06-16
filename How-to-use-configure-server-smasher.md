@@ -9,4 +9,12 @@ Then, select go in your spammer folder and find a file named smconfig.py
 Open it with a text editor (for me it's notepad++)
 ![](https://i.imgur.com/I07PAAP.png)
 
-If you want to use bot token(s), i recommand setting `usemultiple` to true
+/!\ The config file is case sensitive, so make sure to use `True` or `False` and not `true` or `false`
+
+### If you want to use bot token(s)
+i recommand setting `usemultiple` to `True` then putting your tokens in smtokens.txt (one per line)
+`smtokens.txt` can be found in the spammer folder, however there is a known issue about `smtokens.txt` not existing in the spammer folder, in that case just create it
+You also have to make sure `clienttype` is set to `bot`
+
+### If you want to use a user token
+you need to set `usemultiple` to `False`, to set `token` to "[your token]" (the quotes are important), and to set `clienttype`to `user`
