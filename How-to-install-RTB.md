@@ -12,6 +12,9 @@ You need to click on **Clone or download** then on **download ZIP**
 
 **3.** Run main.py, it should handle the instalation of dependencies as well as stuff like FFmpeg
 
+
+
+
 If there is a problem with the installation of the dependencies, use the following command in the RTB folder
 ```
 pip install -r requirements.txt
