@@ -9,4 +9,4 @@ Then, select go in your spammer folder and find a file named smconfig.py
 Open it with a text editor (for me it's notepad++)
 ![](https://i.imgur.com/I07PAAP.png)
 
-If you want to use bot token(s), i recommand setting > usemultiple to true
+If you want to use bot token(s), i recommand setting `usemultiple` to true
