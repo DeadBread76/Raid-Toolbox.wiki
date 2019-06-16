@@ -1,4 +1,4 @@
-If you where redirected here by the Errorfixer script, skip to method 2
+### If you where redirected here by the Errorfixer script, skip to method 2
 
 # Method 1: Installing pip automaticly
 to do so, you need python installed and added to your path.
