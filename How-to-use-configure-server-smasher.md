@@ -20,6 +20,7 @@ You also have to make sure `clienttype` is set to `bot`
 ### If you want to use a user token
 you need to set `usemultiple` to `False`, to set `token` to "[your token]" (the quotes are important), and to set `clienttype`to `user`
 
+### The other options
 
-All the other options are useless as configuring them in now done inside RTB:
+All the other options are useless as configuring them in now done inside server smasher itself:
 ![](https://i.imgur.com/g37mqOj.png)
