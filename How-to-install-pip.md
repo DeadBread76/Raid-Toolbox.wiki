@@ -1,4 +1,4 @@
-# Method 1: Installing pip automaticly
+# Method 1: Installing pip automatically
 ### If you where redirected here by the Errorfixer script, skip to method 2
 
 to do so, you need python installed and added to your path.
@@ -26,3 +26,7 @@ cd "%userprofile%\downloads"
 python get-pip.py
 ```
 And boom! pip is installed
+
+# Linux
+
+To install pip on Linux, run the command `sudo apt install python3-pip` (Ubuntu And Debian) or the equivalent to your Linux distro.
