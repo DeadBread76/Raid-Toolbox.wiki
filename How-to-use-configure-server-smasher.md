@@ -13,7 +13,8 @@ Open it with a text editor (for me it's notepad++)
 
 ### If you want to use bot token(s)
 i recommand setting `usemultiple` to `True` then putting your tokens in smtokens.txt (one per line)
-`smtokens.txt` can be found in the spammer folder, however there is a known issue about `smtokens.txt` not existing in the spammer folder, in that case just create it
+`smtokens.txt` can be found in the spammer folder, however there is a known issue about `smtokens.txt` not existing in the spammer folder, in that case just create it. 
+
 You also have to make sure `clienttype` is set to `bot`
 
 ### If you want to use a user token
