@@ -6,7 +6,9 @@ You need to click on **Clone or download** then on **download ZIP**
 ![](https://i.imgur.com/GtZmpBr.png)
 ![](https://i.imgur.com/CM2OdoX.png)
 
+
 **2.** unzip the file you just downloaded (if you don't know how to do that then you really are a lost cause)
+
 
 **3.** Run main.py, it should handle the instalation of dependencies as well as stuff like FFmpeg
 
