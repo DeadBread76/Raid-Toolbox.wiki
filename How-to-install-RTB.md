@@ -3,5 +3,5 @@
 1. Download RTB from [this page](https://github.com/DeadBread76/Raid-Toolbox)
 You need to click **Clone or download** then on **download ZIP**
 
-![]https://i.imgur.com/GtZmpBr.png
-![]https://i.imgur.com/CM2OdoX.png
+![](https://i.imgur.com/GtZmpBr.png)
+![](https://i.imgur.com/CM2OdoX.png)
