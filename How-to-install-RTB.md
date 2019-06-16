@@ -1,0 +1,1 @@
+### /!\ This guide is assuming you already installed [Python](https://github.com/DeadBread76/Raid-Toolbox/wiki/How-to-install-Python) and [pip](https://github.com/DeadBread76/Raid-Toolbox/wiki/How-to-install-pip)
