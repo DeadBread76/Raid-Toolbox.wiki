@@ -1,3 +1,5 @@
+# THIS IS HIGHLY EXPERIMENTAL
+
 To run RTB on Android, you will need [Termux](https://play.google.com/store/apps/details?id=com.termux), I also highly recommend [Hacker's Keyboard](https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard) to use RTB.
 
 
