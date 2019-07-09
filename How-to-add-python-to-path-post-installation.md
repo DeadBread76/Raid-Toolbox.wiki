@@ -1,4 +1,4 @@
-### /!\ this tutorial require [python](https://github.com/DeadBread76/Raid-Toolbox/wiki/How-to-install-Python) installed
+### /!\ This tutorial requires [python](https://github.com/DeadBread76/Raid-Toolbox/wiki/How-to-install-Python) installed
 _So you were probably redirected here by my fixer, and it's not perfect so maybe it detected python missing path while python was just poorly uninstalled. if that's the case, you just need to click install instead of modify._
 
 Adding python to path can be done easily by the python installer and manually by editing the path entry.
