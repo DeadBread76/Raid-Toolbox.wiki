@@ -1,4 +1,4 @@
-### /!\ This guide assumes that you got RTB installed and working
+### /!\ This guide assumes that you Have RTB installed and working
 
 First, go to your RTB folder
 ![](https://i.imgur.com/qiR3zq1.png)
