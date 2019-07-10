@@ -1,5 +1,3 @@
-## THIS IS HIGHLY EXPERIMENTAL
-
 ### I can't guarantee RTB will work on Termux perfectly, If you have issues submit them and i'll try to fix it.
 
 
