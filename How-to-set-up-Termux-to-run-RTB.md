@@ -11,11 +11,5 @@ Once that is done, install Python by typing `apt install python-dev clang libcry
 
 Once all is installed, type: `git clone https://github.com/DeadBread76/Raid-Toolbox.git` and wait for RTB to download.
 
-Next, Install nano with `pkg install nano`, and then type: `cd Raid-Toolbox`
-
-Now type `nano config.py` and edit the termuxmode value to `1`.
-
-Now save the file by pressing `ctrl` + `X` followed by `y` and enter.
-
-Once that is complete, type `python3 RTB.py` and RTB will launch and detect if it is being run on Termux.
+Next type: `cd Raid-Toolbox` followed by `python3 RTB.py` and RTB will launch and detect if it is being run on Termux.
 
