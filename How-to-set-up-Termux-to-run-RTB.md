@@ -1,7 +1,7 @@
 ### I can't guarantee RTB will work on Termux perfectly, If you have issues submit them and i'll try to fix it.
 
 
-To run RTB on Android, you will need [Termux](https://play.google.com/store/apps/details?id=com.termux), I also highly recommend [Hacker's Keyboard](https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard) to use RTB.
+To run RTB on Android, you will need [Termux](https://play.google.com/store/apps/details?id=com.termux) and [Termux API](https://play.google.com/store/apps/details?id=com.termux.api), I also highly recommend [Hacker's Keyboard](https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard) to use RTB.
 
 
 When You first start Termux, Ensure you have access to the root-repo by typing: `pkg install root-repo`and update everything with `apt update` and then `apt upgrade`.
