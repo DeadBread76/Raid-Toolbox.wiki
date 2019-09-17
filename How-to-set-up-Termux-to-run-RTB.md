@@ -6,7 +6,7 @@ To run RTB on Android, you will need [Termux](https://play.google.com/store/apps
 # Run on Stock Termux (No GUI)
 When You first start Termux, Ensure you have access to the root-repo by typing: `pkg install root-repo`and update everything with `apt update && apt upgrade -y`.
 
-Once that is done, install Python by typing `apt install python-dev clang libcrypt-dev`, and then install git with `pkg install git`.
+Once that is done, install Python by typing `apt install python clang libcrypt`, and then install git with `pkg install git`.
 
 Once all is installed, type: `git clone https://github.com/DeadBread76/Raid-Toolbox.git` and wait for RTB to download.
 
