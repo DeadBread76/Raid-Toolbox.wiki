@@ -42,6 +42,8 @@ def plugin_launch():
         names = [x for x in mdl.__dict__ if not x.startswith("_")]
     globals().update({k: getattr(mdl, k) for k in names})
 ```
+This is only to create a basic loader for your plugin, and it can basically be used to run anything.
+
 To get Plugins.helper in the subprocess, use this:
 ```python
 sys.path.append(os.getcwd())
@@ -64,6 +66,5 @@ while True:
         else:
             break
 ```
-This is only to create a basic loader for your plugin, and it can basically be used to run anything.
 
 If you make something, and want it in the repo, hit me up on telegram [@DeadBread76](https://t.me/DeadBread76)
