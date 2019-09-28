@@ -42,6 +42,28 @@ def plugin_launch():
         names = [x for x in mdl.__dict__ if not x.startswith("_")]
     globals().update({k: getattr(mdl, k) for k in names})
 ```
+To get Plugins.helper in the subprocess, use this:
+```python
+sys.path.append(os.getcwd())
+import plugins.helper
+```
+If you want to use proxies, or just set up a request, use this:
+```python
+headers, proxies = plugins.helper.setup_request(token)
+```
+This is to handle proxy timeouts:
+```python
+while True:
+    try:
+        src = s.get('https://canary.discordapp.com/api/v6/users/@me', headers=headers, proxies=proxies, timeout=10)
+    except Exception:
+        if plugins.helper.use_proxies == 1:
+            proxies = plugins.helper.request_new_proxy()
+        else:
+            break
+        else:
+            break
+```
 This is only to create a basic loader for your plugin, and it can basically be used to run anything.
 
-I can't wait to see what you make!
+If you make something, and want it in the repo, hit me up on telegram [@DeadBread76](https://t.me/DeadBread76)
